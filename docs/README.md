@@ -1,28 +1,41 @@
-# Web_Tech documentation
+# Web_Tech: documentation
 
-Last updated: 2026-12-05
+Web_Tech is a collection of web technology course exercises. It holds static HTML, CSS and JavaScript
+labs (mid term), PHP labs (final term), a small PHP book library app that uses MySQL, and a personal
+portfolio page. The code runs from plain files, with no build step and no package manager.
 
-Web_Tech is a collection of web technology course exercises. It holds static HTML, CSS and JavaScript labs (mid term), PHP labs (final term), a small PHP book library app, and a personal portfolio page. The code runs from plain files. There is no build step and no package manager.
+## The five pillars
 
-## What is in this folder
+| # | Pillar | What it answers | Start here |
+|---|--------|-----------------|------------|
+| 1 | Docs as Code | How these docs are written, reviewed and kept current | [01-docs-as-code](01-docs-as-code/README.md) |
+| 2 | arc42 | The whole architecture, in 12 standard sections | [02-arc42](02-arc42/README.md) |
+| 3 | C4 model | Architecture diagrams: context → containers → components → code | [03-c4-model](03-c4-model/README.md) |
+| 4 | ADR (MADR) | Why each significant technical decision was made | [04-adr](04-adr/README.md) |
+| 5 | RTM | Requirement → design → code → test, and the gaps | [05-rtm](05-rtm/README.md) |
 
-| Folder or file | What it holds |
-|----------------|---------------|
-| [architecture/README.md](architecture/README.md) | arc42 architecture documentation, one file per section (12 sections). |
-| [adr/README.md](adr/README.md) | Architecture Decision Records: the decisions behind the code, plus the template for new ones. |
-| [requirements/traceability-matrix.md](requirements/traceability-matrix.md) | Requirements traceability matrix: each requirement, its design, code, tests and status. |
+## Where to start
 
-## Docs as code
+| You are… | Read |
+|----------|------|
+| New to the project | [arc42 §1 Introduction](02-arc42/01-introduction-and-goals.md), then [C4 Level 1](03-c4-model/01-system-context.md) and [Level 2](03-c4-model/02-container.md) |
+| About to change the code | [Docs as Code guide](01-docs-as-code/README.md) and [ADR index](04-adr/README.md) |
+| Reviewing or testing | [Traceability matrix](05-rtm/README.md) |
+| Running the labs | [arc42 §7 Deployment view](02-arc42/07-deployment-view.md) and [C4 Deployment](03-c4-model/05-deployment.md) |
 
-These rules apply to every change in this repository:
+## Other documentation
 
-- Docs live in the repository, next to the code they describe.
-- Docs are Markdown. Diagrams are Mermaid, so they render on GitHub.
-- Documentation changes go in the same pull request as the code they describe.
-- A new architectural decision gets a new ADR. Never rewrite an accepted ADR. If a decision changes, write a new ADR that supersedes the old one, and set the old status to superseded.
-- The requirements traceability matrix gets one row for every new requirement.
-- Keep the arc42 sections and the RTM in step with the code. Mark anything that is inferred from the code as (inferred).
+These files are outside this `docs/` folder. They are the course and repository notes, and they are
+not changed by these docs.
 
-## Other notes in the repository
+- [`README.md`](../README.md): repository description and the local run command.
+- [`ARCHITECTURE.md`](../ARCHITECTURE.md): short architecture notes and the folder map.
+- [`CLAUDE.md`](../CLAUDE.md): rules for working in the repository.
+- `MID TERM/PDF/`: lab instruction PDFs (reference material).
+- `MID TERM/IMAGE/`: images for the single-file labs.
 
-The repository root also holds `README.md`, `ARCHITECTURE.md` and `CLAUDE.md`. These are notes written outside this docs set. This set links to them where they add facts, and it does not change them.
+## Status
+
+| Generated | Commit | Scope |
+|-----------|--------|-------|
+| 2026-12-06 | `d6d0d42` | Whole repository. Migrated from the 2026-12-05 layout (architecture, ADR and RTM folders) into the five pillars. Code checked at `d6d0d42`. |
